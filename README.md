@@ -2,9 +2,9 @@
 
 # Hi, I'm FreeYJQ 👋
 
-**AI 应用开发工程师 · 杭州**
+**AI 应用开发工程师 / FDE · 杭州**
 
-聚焦把大模型与算法服务接入真实业务：Agent 编排、RAG 检索、SSE 流式交互、全栈交付。
+聚焦把大模型与算法服务接入真实业务：Agent 编排、RAG 检索、SSE 流式交互与项目交付。
 
 [![GitHub](https://img.shields.io/badge/GitHub-FreeYJQ-181717?logo=github)](https://github.com/FreeYJQ)
 [![Location](https://img.shields.io/badge/Location-杭州-blue)](https://github.com/FreeYJQ)
@@ -17,7 +17,7 @@
 - **AI 应用层**：Agent / ReAct / Function Calling / 上下文工程 / RAG / 评测 / MCP
 - **前端**：Vue 3 / React / Vite / Element Plus / LogicFlow / ECharts / SSE
 - **后端与数据**：Spring Boot / MyBatis-Plus / Sa-Token / FastAPI / MySQL / Redis / MongoDB / Milvus
-- **工程化**：Docker / Nginx / CI 概念 / ADR / 可观测性 / AI 辅助研发
+- **工程化**：Docker / Nginx / CI/CD / ADR / TraceID / 降级回滚 / AI 辅助研发
 
 ## 🚀 原创项目
 
